@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.fridgematee.app-mergeDebugResources-34:/layout/activity_main.xml",
+        "source": "com.example.fridgematee.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\9.2.1\\com.example.fridgematee.app-mergeDebugResources-34:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\9.2.1\\com.example.fridgematee.app-main-37:\\layout\\activity_main.xml"
+    }
+]

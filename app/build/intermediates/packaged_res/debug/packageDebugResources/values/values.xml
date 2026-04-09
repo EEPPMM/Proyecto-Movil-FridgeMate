@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">FridgeMatee</string>
+    <string name="item_account">Account</string>
+    <string name="item_chats">Chats</string>
+    <string name="item_profile">Profile</string>
+    <style name="Base.Theme.FridgeMatee" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.FridgeMatee" parent="Base.Theme.FridgeMatee"/>
+</resources>

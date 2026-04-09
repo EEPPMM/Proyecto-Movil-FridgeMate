@@ -1,0 +1,25 @@
+com.example.fridgematee
+color black
+color white
+drawable ic_account
+drawable ic_chat
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_profile
+id bottomNV
+id item_account
+id item_chat
+id item_profile
+id main
+layout activity_main
+menu menu_buttom
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string item_account
+string item_chats
+string item_profile
+style Base_Theme_FridgeMatee
+style Theme_FridgeMatee
+xml backup_rules
+xml data_extraction_rules
